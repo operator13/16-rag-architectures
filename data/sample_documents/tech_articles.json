@@ -1,0 +1,84 @@
+{
+  "documents": [
+    {
+      "id": "doc_001",
+      "title": "Introduction to Artificial Intelligence",
+      "content": "Artificial Intelligence (AI) is the simulation of human intelligence processes by machines, especially computer systems. These processes include learning (the acquisition of information and rules for using the information), reasoning (using rules to reach approximate or definite conclusions), and self-correction. AI can be categorized into narrow AI (designed for specific tasks) and general AI (hypothetical human-level intelligence).",
+      "metadata": {
+        "source": "Tech Encyclopedia",
+        "topic": "AI",
+        "date": "2024-01-15"
+      }
+    },
+    {
+      "id": "doc_002",
+      "title": "Machine Learning Fundamentals",
+      "content": "Machine Learning is a subset of AI that enables systems to learn and improve from experience without being explicitly programmed. It focuses on developing algorithms that can access data and use it to learn for themselves. The three main types are supervised learning (labeled data), unsupervised learning (unlabeled data), and reinforcement learning (reward-based).",
+      "metadata": {
+        "source": "ML Handbook",
+        "topic": "Machine Learning",
+        "date": "2024-02-20"
+      }
+    },
+    {
+      "id": "doc_003",
+      "title": "Deep Learning and Neural Networks",
+      "content": "Deep learning is a subset of machine learning that uses neural networks with many layers (deep neural networks) to analyze various factors of data. Neural networks are inspired by the structure of the human brain, consisting of interconnected nodes (neurons) organized in layers. Popular architectures include CNNs for images and Transformers for text.",
+      "metadata": {
+        "source": "DL Guide",
+        "topic": "Deep Learning",
+        "date": "2024-03-10"
+      }
+    },
+    {
+      "id": "doc_004",
+      "title": "Natural Language Processing",
+      "content": "Natural Language Processing (NLP) is a branch of AI that helps computers understand, interpret, and manipulate human language. NLP combines computational linguistics with statistical, machine learning, and deep learning models. Applications include translation, sentiment analysis, chatbots, and question-answering systems.",
+      "metadata": {
+        "source": "NLP Textbook",
+        "topic": "NLP",
+        "date": "2024-04-05"
+      }
+    },
+    {
+      "id": "doc_005",
+      "title": "Retrieval-Augmented Generation (RAG)",
+      "content": "Retrieval-Augmented Generation (RAG) combines information retrieval with text generation. It first retrieves relevant documents from a knowledge base, then uses them to generate more accurate, grounded responses. This approach helps reduce hallucinations and keeps AI responses factual and up-to-date.",
+      "metadata": {
+        "source": "AI Research Papers",
+        "topic": "RAG",
+        "date": "2024-05-12"
+      }
+    },
+    {
+      "id": "doc_006",
+      "title": "Vector Databases for AI",
+      "content": "Vector databases are specialized systems designed to store and retrieve high-dimensional vectors (embeddings). They enable efficient similarity search, which is crucial for RAG applications. Popular vector databases include Pinecone, Weaviate, Milvus, Qdrant, and ChromaDB. They use algorithms like HNSW and IVF for fast nearest-neighbor search.",
+      "metadata": {
+        "source": "Database Weekly",
+        "topic": "Databases",
+        "date": "2024-06-01"
+      }
+    },
+    {
+      "id": "doc_007",
+      "title": "Large Language Models",
+      "content": "Large Language Models (LLMs) are AI models trained on vast amounts of text data. They can understand and generate human-like text. Notable examples include GPT-4, Claude, Llama, and PaLM. LLMs form the generation component in RAG systems, producing responses based on retrieved context.",
+      "metadata": {
+        "source": "AI Today",
+        "topic": "LLMs",
+        "date": "2024-06-15"
+      }
+    },
+    {
+      "id": "doc_008",
+      "title": "Embedding Models",
+      "content": "Embedding models convert text into dense numerical vectors that capture semantic meaning. Similar texts have similar embeddings, enabling semantic search. Popular embedding models include OpenAI's text-embedding-3, Sentence Transformers, and Cohere's embed. The quality of embeddings significantly impacts RAG retrieval accuracy.",
+      "metadata": {
+        "source": "ML Engineering Blog",
+        "topic": "Embeddings",
+        "date": "2024-07-01"
+      }
+    }
+  ]
+}
